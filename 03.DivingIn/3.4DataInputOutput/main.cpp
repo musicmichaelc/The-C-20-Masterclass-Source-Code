@@ -1,5 +1,22 @@
 #include <iostream>
+#include <print>
+#include <string>
 
-int main(){
-    std::cout << "Hello, World!" << "\n";
+using namespace std;
+
+
+int main()
+{
+  string fullName;
+  int age{};
+
+  print("Please type in your full name: ");
+  getline(cin, fullName);
+  print("Please type in your age: ");
+  cin >> age;
+
+  println("Hello, {}. You are {} years old.", fullName, age);
+
+  return EXIT_SUCCESS;
 }
+
